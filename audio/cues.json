@@ -1,0 +1,19 @@
+{
+  "look": "realistic",
+  "cues": [
+    {"id":"rifle","when":"The player fires a rifle shot.","event":"ranged.gunshot","thing":"rifle","source":"generated","files":["seattle-rifle-shot.mp3"],"task_id":"13d7c355-1e56-5279-a4a2-c8886c7f5e3f"},
+    {"id":"pickup","when":"The player collects an experience orb.","event":"reward.item","source":"code","preset":"item_pickup_soft"},
+    {"id":"upgrade","when":"The level-up choice opens.","event":"ui.open","source":"code","preset":"ui_open"},
+    {"id":"select","when":"The player chooses an upgrade.","event":"ui.confirm","source":"code","preset":"ui_confirm"},
+    {"id":"toggle","when":"The player toggles automatic aiming and firing.","event":"ui.toggle","source":"code","preset":"ui_toggle"},
+    {"id":"enemy-shot","when":"A tech zombie fires a single shot.","event":"ranged.gunshot","source":"missing"},
+    {"id":"enemy-hit","when":"A bullet hits a zombie.","event":"impact.generic","source":"code","preset":"hit","stand_in":true,"differs":"Synthesized generic impact rather than recorded flesh impact."},
+    {"id":"enemy-death","when":"A zombie falls after defeat.","event":"move.land","source":"code","preset":"body_fall","stand_in":true,"differs":"Synthesized body thud, not a recorded fall."},
+    {"id":"player-hurt","when":"The player takes damage.","event":"life.hurt","source":"code","preset":"hit_heavy","stand_in":true,"differs":"Synthesized impact rather than a human hurt sound."},
+    {"id":"zombie-groan","when":"A nearby zombie groans.","event":"creature.animal","thing":"zombie","source":"missing"},
+    {"id":"footsteps","when":"The player walks on the Seattle pavement.","event":"move.footstep","thing":"concrete","source":"missing","note":"Synthesized footsteps were removed because their sound and timing did not match the player animation."},
+    {"id":"bullet-cover","when":"A bullet strikes a vehicle or building.","event":"impact.metal","source":"missing"},
+    {"id":"game-over","when":"The player is overwhelmed and the run ends.","event":"jingle.lose","source":"missing"},
+    {"id":"wind","when":"Wind moves through the abandoned Seattle street.","event":"ambience.wind","loop":true,"source":"missing"}
+  ]
+}
