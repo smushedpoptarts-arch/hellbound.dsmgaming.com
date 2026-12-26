@@ -1,0 +1,635 @@
+{
+  "things": [
+    {
+      "id": "coffee-shop",
+      "kind": "seattle-storefront",
+      "name": "Overgrown coffee shop",
+      "at": [
+        -28.71,
+        0,
+        -16.65
+      ],
+      "yaw": 90,
+      "ground": true,
+      "scale": 1.59
+    },
+    {
+      "id": "apartments-west",
+      "kind": "seattle-apartments",
+      "name": "Apartments, west sidewalk",
+      "at": [
+        -27.41,
+        0,
+        -56.86
+      ],
+      "yaw": 90,
+      "ground": true,
+      "scale": 2.29
+    },
+    {
+      "id": "car-east-82",
+      "kind": "seattle-car",
+      "name": "Parked car, east 82",
+      "at": [
+        11.53,
+        0.05,
+        -85.7
+      ],
+      "yaw": 145.5,
+      "ground": false,
+      "scale": 1.08
+    },
+    {
+      "id": "car-west-80",
+      "kind": "seattle-car",
+      "name": "Parked car, west 80",
+      "at": [
+        3.85,
+        0,
+        3.01
+      ],
+      "yaw": 207.7,
+      "ground": true,
+      "scale": 1.56
+    },
+    {
+      "id": "hideout-emerald-cluster",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 01",
+      "at": [
+        -5.5,
+        0,
+        -6.35
+      ],
+      "yaw": 24,
+      "scale": 0.82,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-02",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 02",
+      "at": [
+        -8,
+        0,
+        -2
+      ],
+      "yaw": 141,
+      "scale": 0.6,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-03",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 03",
+      "at": [
+        -8.2,
+        0,
+        1.2
+      ],
+      "yaw": -35,
+      "scale": 0.82,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-04",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 04",
+      "at": [
+        -7,
+        0,
+        4.7
+      ],
+      "yaw": 76,
+      "scale": 0.7,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-05",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 05",
+      "at": [
+        -4.8,
+        0,
+        7
+      ],
+      "yaw": 209,
+      "scale": 1,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-06",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 06",
+      "at": [
+        -1.2,
+        0,
+        8.4
+      ],
+      "yaw": 90,
+      "scale": 0.66,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-07",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 07",
+      "at": [
+        2.6,
+        0,
+        8.1
+      ],
+      "yaw": 272,
+      "scale": 0.8,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-08",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 08",
+      "at": [
+        6.3,
+        0,
+        5.6
+      ],
+      "yaw": 15,
+      "scale": 0.72,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-09",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 09",
+      "at": [
+        8,
+        0,
+        2.8
+      ],
+      "yaw": 198,
+      "scale": 0.58,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-10",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 10",
+      "at": [
+        7.4,
+        0,
+        -4.7
+      ],
+      "yaw": 65,
+      "scale": 0.72,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-11",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 11",
+      "at": [
+        4,
+        0,
+        -7.5
+      ],
+      "yaw": 125,
+      "scale": 0.85,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-12",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 12",
+      "at": [
+        0.1,
+        0,
+        -8.6
+      ],
+      "yaw": 220,
+      "scale": 0.55,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-13",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 13",
+      "at": [
+        -4.1,
+        0,
+        -3
+      ],
+      "yaw": 298,
+      "scale": 0.58,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-14",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 14",
+      "at": [
+        -3.3,
+        0,
+        2.8
+      ],
+      "yaw": 53,
+      "scale": 0.52,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-15",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 15",
+      "at": [
+        2.3,
+        0,
+        3.2
+      ],
+      "yaw": 163,
+      "scale": 0.53,
+      "ground": true
+    },
+    {
+      "id": "hideout-growth-16",
+      "kind": "hideout-emerald-cluster",
+      "name": "Emerald growth 16",
+      "at": [
+        3,
+        0,
+        -5.5
+      ],
+      "yaw": 310,
+      "scale": 0.5,
+      "ground": true
+    },
+    {
+      "id": "hideout-starter-bench",
+      "kind": "hideout-bench",
+      "name": "Two crates and plywood",
+      "at": [
+        -1.95,
+        0.02,
+        -8.41
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "hideout-elevator",
+      "kind": "hideout-elevator",
+      "name": "harry potter elevator",
+      "at": [
+        5.5,
+        0.08,
+        -1.64
+      ],
+      "yaw": -87.7,
+      "ground": true,
+      "scale": 0.72
+    },
+    {
+      "id": "seattle-apartments-1",
+      "kind": "seattle-apartments",
+      "name": "Seattle apartments 1",
+      "at": [
+        20.71,
+        0,
+        -97.28
+      ],
+      "yaw": -450.5,
+      "ground": true
+    },
+    {
+      "id": "metro-bus",
+      "kind": "seattle-bus",
+      "name": "Abandoned metro bus",
+      "at": [
+        -9.62,
+        0,
+        4.02
+      ],
+      "yaw": 186.5,
+      "ground": true,
+      "scale": 1.67
+    },
+    {
+      "id": "seattle-bus-1",
+      "kind": "seattle-bus",
+      "name": "Seattle bus 1",
+      "at": [
+        -6.95,
+        0,
+        -16.83
+      ],
+      "yaw": 163.8,
+      "ground": true,
+      "scale": 1.67
+    },
+    {
+      "id": "first-map-covered-car-01",
+      "kind": "seattle-coveredcar",
+      "name": "Covered car, north intersection",
+      "at": [
+        -8,
+        0,
+        -40
+      ],
+      "yaw": 26,
+      "ground": true
+    },
+    {
+      "id": "first-map-covered-car-02",
+      "kind": "seattle-coveredcar",
+      "name": "Covered car, industrial block",
+      "at": [
+        8,
+        0,
+        -107
+      ],
+      "yaw": -18,
+      "ground": true
+    },
+    {
+      "id": "first-map-covered-car-03",
+      "kind": "seattle-coveredcar",
+      "name": "Covered car, east lot",
+      "at": [
+        20,
+        0,
+        -84
+      ],
+      "yaw": 93,
+      "ground": true
+    },
+    {
+      "id": "first-map-barrier-01",
+      "kind": "seattle-barrier",
+      "name": "Road barrier, north intersection",
+      "at": [
+        -11,
+        0,
+        -34
+      ],
+      "yaw": -22,
+      "ground": true
+    },
+    {
+      "id": "first-map-barrier-02",
+      "kind": "seattle-barrier",
+      "name": "Road barrier, east sidewalk",
+      "at": [
+        14,
+        0,
+        -58
+      ],
+      "yaw": 80,
+      "ground": true
+    },
+    {
+      "id": "first-map-barrier-03",
+      "kind": "seattle-barrier",
+      "name": "Road barrier, industrial approach",
+      "at": [
+        -13,
+        0,
+        -111
+      ],
+      "yaw": -65,
+      "ground": true
+    },
+    {
+      "id": "first-map-barrier-04",
+      "kind": "seattle-barrier",
+      "name": "Road barrier, industrial approach east",
+      "at": [
+        12,
+        0,
+        -124
+      ],
+      "yaw": 35,
+      "ground": true
+    },
+    {
+      "id": "first-map-barrier-05",
+      "kind": "seattle-barrier",
+      "name": "Road barrier, east lot entrance",
+      "at": [
+        26,
+        0,
+        -88
+      ],
+      "yaw": 85,
+      "ground": true
+    },
+    {
+      "id": "first-map-barrier-06",
+      "kind": "seattle-barrier",
+      "name": "Road barrier, west block",
+      "at": [
+        -19,
+        0,
+        -138
+      ],
+      "yaw": 80,
+      "ground": true
+    },
+    {
+      "id": "first-map-barrier-07",
+      "kind": "seattle-barrier",
+      "name": "Road barrier, far intersection",
+      "at": [
+        4,
+        0,
+        -139
+      ],
+      "yaw": -24,
+      "ground": true
+    },
+    {
+      "id": "first-map-residential-block",
+      "kind": "seattle-block",
+      "name": "Residential block",
+      "at": [
+        30,
+        0,
+        -70
+      ],
+      "yaw": -90,
+      "ground": true
+    },
+    {
+      "id": "first-map-industrial-warehouse",
+      "kind": "seattle-factory",
+      "name": "Brick industrial warehouse",
+      "at": [
+        30,
+        0,
+        -136
+      ],
+      "yaw": -90,
+      "ground": true
+    },
+    {
+      "id": "first-map-overgrowth-01",
+      "kind": "seattle-overgrowth",
+      "name": "Seattle overgrowth 01",
+      "at": [
+        -21,
+        0,
+        -4
+      ],
+      "yaw": 32,
+      "ground": true
+    },
+    {
+      "id": "first-map-overgrowth-02",
+      "kind": "seattle-overgrowth",
+      "name": "Seattle overgrowth 02",
+      "at": [
+        21,
+        0,
+        -23
+      ],
+      "yaw": 110,
+      "ground": true
+    },
+    {
+      "id": "first-map-overgrowth-03",
+      "kind": "seattle-overgrowth",
+      "name": "Seattle overgrowth 03",
+      "at": [
+        -18,
+        0,
+        -31
+      ],
+      "yaw": -28,
+      "ground": true
+    },
+    {
+      "id": "first-map-overgrowth-04",
+      "kind": "seattle-overgrowth",
+      "name": "Seattle overgrowth 04",
+      "at": [
+        19,
+        0,
+        -45
+      ],
+      "yaw": 18,
+      "ground": true
+    },
+    {
+      "id": "first-map-overgrowth-05",
+      "kind": "seattle-overgrowth",
+      "name": "Seattle overgrowth 05",
+      "at": [
+        -18,
+        0,
+        -73
+      ],
+      "yaw": 135,
+      "ground": true
+    },
+    {
+      "id": "first-map-overgrowth-06",
+      "kind": "seattle-overgrowth",
+      "name": "Seattle overgrowth 06",
+      "at": [
+        21,
+        0,
+        -97
+      ],
+      "yaw": 42,
+      "ground": true
+    },
+    {
+      "id": "first-map-overgrowth-07",
+      "kind": "seattle-overgrowth",
+      "name": "Seattle overgrowth 07",
+      "at": [
+        -18,
+        0,
+        -120
+      ],
+      "yaw": 73,
+      "ground": true
+    },
+    {
+      "id": "first-map-overgrowth-08",
+      "kind": "seattle-overgrowth",
+      "name": "Seattle overgrowth 08",
+      "at": [
+        23,
+        0,
+        -151
+      ],
+      "yaw": 12,
+      "ground": true
+    },
+    {
+      "id": "first-map-fence-west-01",
+      "kind": "seattle-fence",
+      "name": "West loading fence 01",
+      "at": [
+        -34,
+        0,
+        -108
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "first-map-fence-west-02",
+      "kind": "seattle-fence",
+      "name": "West loading fence 02",
+      "at": [
+        -31.85,
+        0,
+        -108
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "first-map-fence-west-03",
+      "kind": "seattle-fence",
+      "name": "West loading fence 03",
+      "at": [
+        -29.7,
+        0,
+        -108
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "first-map-fence-west-04",
+      "kind": "seattle-fence",
+      "name": "West loading fence 04",
+      "at": [
+        -27.55,
+        0,
+        -108
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {"id":"hideout-community-shelf-01","kind":"hideout-community-shelf","name":"Supply shelf","at":[-6.4,0,-5.2],"yaw":-40,"ground":true},
+    {"id":"hideout-community-medical-01","kind":"hideout-community-medical","name":"Medical supply box","at":[-5,0,-4.8],"yaw":15,"ground":true},
+    {"id":"hideout-community-container-01","kind":"hideout-community-container","name":"Supply container","at":[-6.4,0,6.2],"yaw":25,"ground":true},
+    {"id":"hideout-community-chair-01","kind":"hideout-community-chair","name":"Wooden chair","at":[-2,0,6.6],"yaw":-15,"ground":true},
+    {"id":"hideout-community-toolcart-01","kind":"hideout-community-toolcart","name":"Tool cart","at":[-4.6,0,-7.5],"yaw":10,"ground":true},
+    {"id":"hideout-community-toolbox-01","kind":"hideout-community-toolbox","name":"Tool chest","at":[-3.7,0,-6.7],"yaw":-8,"ground":true},
+    {"id":"hideout-community-crate-01","kind":"hideout-community-crate","name":"Wooden supply crate","at":[2.3,0,6.6],"yaw":16,"ground":true},
+    {"id":"hideout-community-lantern-01","kind":"hideout-community-lantern","name":"Lantern","at":[-4.8,0,5.6],"yaw":12,"ground":true},
+    {"id":"street-community-lamp-01","kind":"street-community-lamp","name":"West sidewalk lamp","at":[-16,0,14],"yaw":0,"ground":true},
+    {"id":"street-community-trash-01","kind":"street-community-trash","name":"West sidewalk trash cans","at":[-16,0,-7],"yaw":15,"ground":true},
+    {"id":"street-community-bag-01","kind":"street-community-bag","name":"West sidewalk refuse","at":[-17,0,-8.4],"yaw":20,"ground":true},
+    {"id":"street-community-cafe-01","kind":"street-community-cafe","name":"East sidewalk cafe table","at":[16.5,0,-12],"yaw":90,"ground":true},
+    {"id":"street-community-container-01","kind":"street-community-container","name":"West sidewalk container","at":[-16,0,-37],"yaw":12,"ground":true},
+    {"id":"street-community-lamp-02","kind":"street-community-lamp","name":"East sidewalk lamp","at":[16,0,-63],"yaw":180,"ground":true},
+    {"id":"street-community-trash-02","kind":"street-community-trash","name":"West block trash cans","at":[-17,0,-82],"yaw":-10,"ground":true},
+    {"id":"street-community-crate-01","kind":"street-community-crate","name":"East block crate","at":[16,0,-100],"yaw":25,"ground":true},
+    {"id":"street-community-bag-02","kind":"street-community-bag","name":"West loading refuse","at":[-16,0,-126],"yaw":70,"ground":true},
+    {"id":"street-community-lamp-03","kind":"street-community-lamp","name":"West loading lamp","at":[-16,0,-144],"yaw":0,"ground":true},
+    {"id":"street-community-container-02","kind":"street-community-container","name":"East industrial container","at":[16,0,-149],"yaw":15,"ground":true}
+  ],
+  "kinds": {}
+}
